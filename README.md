@@ -1,1 +1,1 @@
-Go and Odin are great languages
+Simple is better but not always easier
